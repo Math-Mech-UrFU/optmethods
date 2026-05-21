@@ -1,6 +1,6 @@
 [project]
-name = "optmethods"
-version = "0.1.0"
+name = "optmethods_lp"
+version = "0.1.1"
 description = "Optimization methods for linear programming"
 license = "MIT"
 authors = [
@@ -20,7 +20,10 @@ dependencies = [
     "scipy>=1.16",
     "pyscipopt>=6.2.1"
 ]
-
+[tool.poetry]
+packages = [
+    { include = "optmethods_lp" }
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

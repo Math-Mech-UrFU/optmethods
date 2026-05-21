@@ -1,6 +1,6 @@
 from pyscipopt import Model
 
-from utils import (
+from .utils import (
     _move_bounds_to_constraints,
     _get_cons_matrix,
     _create_dual_conss
